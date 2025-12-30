@@ -6,3 +6,4 @@ plotly
 spacy
 sentence-transformers
 networkx
+reportlab
