@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#4F46E5"        # Indigo
+backgroundColor = "#0E1117"     # Dark background
+secondaryBackgroundColor = "#1C1F26"
+textColor = "#E5E7EB"
+font = "sans serif"
